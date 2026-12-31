@@ -1,5 +1,5 @@
 {
-  "chunks": 325091,
+  "chunks": 327800,
   "coverage_by_section": [
     {
       "coverage_percent": 100.0,
@@ -38,8 +38,8 @@
     },
     {
       "coverage_percent": 100.0,
-      "indexed_documents": 253,
-      "manifest_documents": 253,
+      "indexed_documents": 256,
+      "manifest_documents": 256,
       "missing_documents": 0,
       "section": "SEMPB"
     }
@@ -47,8 +47,8 @@
   "coverage_by_year": [
     {
       "coverage_percent": 100.0,
-      "indexed_documents": 25,
-      "manifest_documents": 25,
+      "indexed_documents": 28,
+      "manifest_documents": 28,
       "missing_documents": 0,
       "year": 2026
     },
@@ -144,8 +144,8 @@
       "year": 2013
     }
   ],
-  "database_bytes": 1263128576,
-  "database_mib": 1204.6,
+  "database_bytes": 1273954304,
+  "database_mib": 1214.9,
   "documents_without_chunks": [],
   "documents_without_pages": [],
   "duplicate_document_hashes": [
@@ -179,215 +179,215 @@
   "field_completeness": {
     "active_ingredient": {
       "available": true,
-      "coverage_percent": 75.01,
+      "coverage_percent": 75.07,
       "label": "Principio activo",
-      "missing": 6261,
-      "present": 18796,
-      "total": 25057
+      "missing": 6271,
+      "present": 18886,
+      "total": 25157
     },
     "concept": {
       "available": true,
       "coverage_percent": 98.62,
       "label": "Concepto",
       "missing": 346,
-      "present": 24711,
-      "total": 25057
+      "present": 24811,
+      "total": 25157
     },
     "expediente": {
       "available": true,
-      "coverage_percent": 80.02,
+      "coverage_percent": 80.09,
       "label": "Expediente",
-      "missing": 5006,
-      "present": 20051,
-      "total": 25057
+      "missing": 5010,
+      "present": 20147,
+      "total": 25157
     },
     "identifiers": {
       "available": true,
-      "coverage_percent": 88.35,
+      "coverage_percent": 88.38,
       "label": "Expediente o radicado",
-      "missing": 2919,
-      "present": 22138,
-      "total": 25057
+      "missing": 2922,
+      "present": 22235,
+      "total": 25157
     },
     "interested_party": {
       "available": true,
-      "coverage_percent": 84.47,
+      "coverage_percent": 84.51,
       "label": "Interesado",
-      "missing": 3892,
-      "present": 21165,
-      "total": 25057
+      "missing": 3896,
+      "present": 21261,
+      "total": 25157
     },
     "numeral": {
       "available": true,
       "coverage_percent": 100.0,
       "label": "Numeral",
       "missing": 0,
-      "present": 25057,
-      "total": 25057
+      "present": 25157,
+      "total": 25157
     },
     "outcome": {
       "available": true,
-      "coverage_percent": 51.33,
+      "coverage_percent": 51.29,
       "label": "Resultado clasificado",
-      "missing": 12196,
-      "present": 12861,
-      "total": 25057
+      "missing": 12255,
+      "present": 12902,
+      "total": 25157
     },
     "page_range": {
       "available": true,
       "coverage_percent": 100.0,
       "label": "Rango de páginas",
       "missing": 0,
-      "present": 25057,
-      "total": 25057
+      "present": 25157,
+      "total": 25157
     },
     "product": {
       "available": true,
-      "coverage_percent": 50.5,
+      "coverage_percent": 50.34,
       "label": "Producto",
-      "missing": 12402,
-      "present": 12655,
-      "total": 25057
+      "missing": 12493,
+      "present": 12664,
+      "total": 25157
     },
     "radicado": {
       "available": true,
-      "coverage_percent": 74.3,
+      "coverage_percent": 74.27,
       "label": "Radicado",
-      "missing": 6439,
-      "present": 18618,
-      "total": 25057
+      "missing": 6473,
+      "present": 18684,
+      "total": 25157
     }
   },
   "foreign_key_errors": 0,
   "fts_rowid_mismatches": 0,
-  "fts_rows": 325091,
-  "generated_at": "2026-11-12T04:03:30.295397+00:00",
-  "indexed_documents": 644,
+  "fts_rows": 327800,
+  "generated_at": "2026-12-31T03:56:28.835646+00:00",
+  "indexed_documents": 647,
   "inventory_coverage_percent": 100.0,
-  "manifest_documents": 644,
+  "manifest_documents": 647,
   "missing_documents": [],
   "ocr_candidates": [],
   "page_extraction_errors": [],
   "page_inventory_errors": [],
   "page_inventory_mismatches": [],
   "page_inventory_pending": [],
-  "pages_accounted": 132254,
-  "pages_indexed": 132254,
-  "pages_recorded": 132254,
+  "pages_accounted": 133321,
+  "pages_indexed": 133321,
+  "pages_recorded": 133321,
   "pages_unaccounted": 0,
   "pages_with_extraction_error": 0,
   "pages_with_failed_extraction": 0,
-  "pages_with_source_text": 132254,
-  "pdf_pages": 132254,
-  "regulatory_documents": 644,
+  "pages_with_source_text": 133321,
+  "pdf_pages": 133321,
+  "regulatory_documents": 647,
   "regulatory_extraction_errors": [],
   "regulatory_extraction_pending": [],
   "regulatory_quality": {
-    "low_confidence": 5406,
-    "total": 25057,
-    "unclassified_request_type": 16556,
-    "without_active_ingredient": 6261,
+    "low_confidence": 5409,
+    "total": 25157,
+    "unclassified_request_type": 16585,
+    "without_active_ingredient": 6271,
     "without_concept": 346,
-    "without_expediente": 5006,
-    "without_identifiers": 2919,
-    "without_interested_party": 3892,
+    "without_expediente": 5010,
+    "without_identifiers": 2922,
+    "without_interested_party": 3896,
     "without_numeral": 0,
-    "without_outcome": 12196,
+    "without_outcome": 12255,
     "without_page_range": 0,
-    "without_product": 12402,
-    "without_radicado": 6439,
+    "without_product": 12493,
+    "without_radicado": 6473,
     "without_session_date": 4641,
     "without_uid": 0
   },
   "regulatory_quality_snapshot": {
-    "complete_core_percent": 18.03,
-    "complete_core_records": 4518,
+    "complete_core_percent": 17.96,
+    "complete_core_records": 4519,
     "extractor_versions": [
       {
-        "records": 25057,
+        "records": 25157,
         "version": "6"
       }
     ],
     "field_completeness": {
       "active_ingredient": {
         "available": true,
-        "coverage_percent": 75.01,
+        "coverage_percent": 75.07,
         "label": "Principio activo",
-        "missing": 6261,
-        "present": 18796,
-        "total": 25057
+        "missing": 6271,
+        "present": 18886,
+        "total": 25157
       },
       "concept": {
         "available": true,
         "coverage_percent": 98.62,
         "label": "Concepto",
         "missing": 346,
-        "present": 24711,
-        "total": 25057
+        "present": 24811,
+        "total": 25157
       },
       "expediente": {
         "available": true,
-        "coverage_percent": 80.02,
+        "coverage_percent": 80.09,
         "label": "Expediente",
-        "missing": 5006,
-        "present": 20051,
-        "total": 25057
+        "missing": 5010,
+        "present": 20147,
+        "total": 25157
       },
       "identifiers": {
         "available": true,
-        "coverage_percent": 88.35,
+        "coverage_percent": 88.38,
         "label": "Expediente o radicado",
-        "missing": 2919,
-        "present": 22138,
-        "total": 25057
+        "missing": 2922,
+        "present": 22235,
+        "total": 25157
       },
       "interested_party": {
         "available": true,
-        "coverage_percent": 84.47,
+        "coverage_percent": 84.51,
         "label": "Interesado",
-        "missing": 3892,
-        "present": 21165,
-        "total": 25057
+        "missing": 3896,
+        "present": 21261,
+        "total": 25157
       },
       "numeral": {
         "available": true,
         "coverage_percent": 100.0,
         "label": "Numeral",
         "missing": 0,
-        "present": 25057,
-        "total": 25057
+        "present": 25157,
+        "total": 25157
       },
       "outcome": {
         "available": true,
-        "coverage_percent": 51.33,
+        "coverage_percent": 51.29,
         "label": "Resultado clasificado",
-        "missing": 12196,
-        "present": 12861,
-        "total": 25057
+        "missing": 12255,
+        "present": 12902,
+        "total": 25157
       },
       "page_range": {
         "available": true,
         "coverage_percent": 100.0,
         "label": "Rango de páginas",
         "missing": 0,
-        "present": 25057,
-        "total": 25057
+        "present": 25157,
+        "total": 25157
       },
       "product": {
         "available": true,
-        "coverage_percent": 50.5,
+        "coverage_percent": 50.34,
         "label": "Producto",
-        "missing": 12402,
-        "present": 12655,
-        "total": 25057
+        "missing": 12493,
+        "present": 12664,
+        "total": 25157
       },
       "radicado": {
         "available": true,
-        "coverage_percent": 74.3,
+        "coverage_percent": 74.27,
         "label": "Radicado",
-        "missing": 6439,
-        "present": 18618,
-        "total": 25057
+        "missing": 6473,
+        "present": 18684,
+        "total": 25157
       }
     },
     "field_evidence": {
@@ -395,157 +395,157 @@
       "by_field": [
         {
           "average_confidence": 0.98,
-          "evidence_rows": 24711,
+          "evidence_rows": 24811,
           "field": "concepto",
           "low_confidence": 0,
           "record_coverage_percent": 98.62,
-          "records": 24711
+          "records": 24811
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 20051,
+          "evidence_rows": 20148,
           "field": "expediente",
           "low_confidence": 0,
-          "record_coverage_percent": 80.02,
-          "records": 20051
+          "record_coverage_percent": 80.09,
+          "records": 20147
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 20416,
+          "evidence_rows": 20516,
           "field": "fecha_sesion",
           "low_confidence": 0,
-          "record_coverage_percent": 81.48,
-          "records": 20416
+          "record_coverage_percent": 81.55,
+          "records": 20516
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 20416,
+          "evidence_rows": 20516,
           "field": "fecha_sesion_original",
           "low_confidence": 0,
-          "record_coverage_percent": 81.48,
-          "records": 20416
+          "record_coverage_percent": 81.55,
+          "records": 20516
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 21165,
+          "evidence_rows": 21262,
           "field": "interesado",
           "low_confidence": 0,
-          "record_coverage_percent": 84.47,
-          "records": 21165
+          "record_coverage_percent": 84.51,
+          "records": 21261
         },
         {
           "average_confidence": 0.95,
-          "evidence_rows": 25057,
+          "evidence_rows": 25157,
           "field": "numeral",
           "low_confidence": 0,
           "record_coverage_percent": 100.0,
-          "records": 25057
+          "records": 25157
         },
         {
           "average_confidence": 0.8073,
-          "evidence_rows": 28046,
+          "evidence_rows": 28218,
           "field": "principio_activo",
           "low_confidence": 0,
-          "record_coverage_percent": 74.81,
-          "records": 18746
+          "record_coverage_percent": 74.87,
+          "records": 18834
         },
         {
-          "average_confidence": 0.9086,
-          "evidence_rows": 12655,
+          "average_confidence": 0.9087,
+          "evidence_rows": 12664,
           "field": "producto",
           "low_confidence": 0,
-          "record_coverage_percent": 50.5,
-          "records": 12655
+          "record_coverage_percent": 50.34,
+          "records": 12664
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 18618,
+          "evidence_rows": 18684,
           "field": "radicado",
           "low_confidence": 0,
-          "record_coverage_percent": 74.3,
-          "records": 18618
+          "record_coverage_percent": 74.27,
+          "records": 18684
         },
         {
           "average_confidence": 1.0,
-          "evidence_rows": 25057,
+          "evidence_rows": 25158,
           "field": "rango_paginas",
           "low_confidence": 0,
           "record_coverage_percent": 100.0,
-          "records": 25057
+          "records": 25157
         },
         {
-          "average_confidence": 0.6342,
-          "evidence_rows": 24711,
+          "average_confidence": 0.634,
+          "evidence_rows": 24811,
           "field": "resultado_normalizado",
-          "low_confidence": 11850,
+          "low_confidence": 11909,
           "record_coverage_percent": 98.62,
-          "records": 24711
+          "records": 24811
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 10224,
+          "evidence_rows": 10324,
           "field": "solicitud",
           "low_confidence": 0,
-          "record_coverage_percent": 40.8,
-          "records": 10224
+          "record_coverage_percent": 41.04,
+          "records": 10324
         },
         {
-          "average_confidence": 0.7826,
-          "evidence_rows": 10224,
+          "average_confidence": 0.7821,
+          "evidence_rows": 10324,
           "field": "tipo_solicitud",
-          "low_confidence": 1723,
-          "record_coverage_percent": 40.8,
-          "records": 10224
+          "low_confidence": 1752,
+          "record_coverage_percent": 41.04,
+          "records": 10324
         },
         {
           "average_confidence": 0.95,
-          "evidence_rows": 13891,
+          "evidence_rows": 13896,
           "field": "titulo_numeral",
           "low_confidence": 0,
-          "record_coverage_percent": 55.44,
-          "records": 13891
+          "record_coverage_percent": 55.24,
+          "records": 13896
         }
       ],
       "by_method": [
         {
           "average_confidence": 0.98,
-          "evidence_rows": 96854,
+          "evidence_rows": 97324,
           "method": "explicit_label",
           "origin": "explícito estructurado"
         },
         {
           "average_confidence": 0.98,
-          "evidence_rows": 40832,
+          "evidence_rows": 41032,
           "method": "session_date_label",
           "origin": "otro método"
         },
         {
           "average_confidence": 0.95,
-          "evidence_rows": 38948,
+          "evidence_rows": 39053,
           "method": "numbered_heading",
           "origin": "explícito estructurado"
         },
         {
           "average_confidence": 1.0,
-          "evidence_rows": 25057,
+          "evidence_rows": 25158,
           "method": "page_span",
           "origin": "estructura documental"
         },
         {
-          "average_confidence": 0.6342,
-          "evidence_rows": 24711,
+          "average_confidence": 0.634,
+          "evidence_rows": 24811,
           "method": "outcome_inference",
           "origin": "inferido"
         },
         {
           "average_confidence": 0.82,
-          "evidence_rows": 15563,
+          "evidence_rows": 15653,
           "method": "composition_label",
           "origin": "explícito estructurado"
         },
         {
           "average_confidence": 0.78,
-          "evidence_rows": 11765,
+          "evidence_rows": 11846,
           "method": "dosage_statement",
           "origin": "explícito estructurado"
         },
@@ -556,15 +556,15 @@
           "origin": "explícito estructurado"
         },
         {
-          "average_confidence": 0.7826,
-          "evidence_rows": 10224,
+          "average_confidence": 0.7821,
+          "evidence_rows": 10324,
           "method": "request_type_inference",
           "origin": "inferido"
         }
       ],
       "record_coverage_percent": 100.0,
-      "records": 25057,
-      "rows": 275242
+      "records": 25157,
+      "rows": 276489
     },
     "fields": [
       {
@@ -573,55 +573,55 @@
         "key": "numeral",
         "label": "Numeral",
         "missing": 0,
-        "present": 25057
+        "present": 25157
       },
       {
         "available": true,
-        "coverage_percent": 50.5,
+        "coverage_percent": 50.34,
         "key": "product",
         "label": "Producto",
-        "missing": 12402,
-        "present": 12655
+        "missing": 12493,
+        "present": 12664
       },
       {
         "available": true,
-        "coverage_percent": 75.01,
+        "coverage_percent": 75.07,
         "key": "active_ingredient",
         "label": "Principio activo",
-        "missing": 6261,
-        "present": 18796
+        "missing": 6271,
+        "present": 18886
       },
       {
         "available": true,
-        "coverage_percent": 84.47,
+        "coverage_percent": 84.51,
         "key": "interested_party",
         "label": "Interesado",
-        "missing": 3892,
-        "present": 21165
+        "missing": 3896,
+        "present": 21261
       },
       {
         "available": true,
-        "coverage_percent": 80.02,
+        "coverage_percent": 80.09,
         "key": "expediente",
         "label": "Expediente",
-        "missing": 5006,
-        "present": 20051
+        "missing": 5010,
+        "present": 20147
       },
       {
         "available": true,
-        "coverage_percent": 74.3,
+        "coverage_percent": 74.27,
         "key": "radicado",
         "label": "Radicado",
-        "missing": 6439,
-        "present": 18618
+        "missing": 6473,
+        "present": 18684
       },
       {
         "available": true,
-        "coverage_percent": 88.35,
+        "coverage_percent": 88.38,
         "key": "identifiers",
         "label": "Expediente o radicado",
-        "missing": 2919,
-        "present": 22138
+        "missing": 2922,
+        "present": 22235
       },
       {
         "available": true,
@@ -629,7 +629,7 @@
         "key": "page_range",
         "label": "Rango de páginas",
         "missing": 0,
-        "present": 25057
+        "present": 25157
       },
       {
         "available": true,
@@ -637,27 +637,27 @@
         "key": "concept",
         "label": "Concepto",
         "missing": 346,
-        "present": 24711
+        "present": 24811
       },
       {
         "available": true,
-        "coverage_percent": 51.33,
+        "coverage_percent": 51.29,
         "key": "outcome",
         "label": "Resultado clasificado",
-        "missing": 12196,
-        "present": 12861
+        "missing": 12255,
+        "present": 12902
       }
     ],
     "record_confidence": {
       "available": true,
-      "average": 0.7779,
-      "low": 5406,
+      "average": 0.778,
+      "low": 5409,
       "missing": 0
     },
-    "records": 25057,
+    "records": 25157,
     "status": "available"
   },
-  "regulatory_records": 25057,
+  "regulatory_records": 25157,
   "schema_version": 7,
   "sqlite_integrity": "ok",
   "status": "ok",

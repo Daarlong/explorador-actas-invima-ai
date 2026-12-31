@@ -1,15 +1,15 @@
 {
-  "after": 325091,
-  "before": 324938,
+  "after": 327800,
+  "before": 325102,
   "build_signature": "tokenizer-v1-random-indexing-v1-int8-source-fingerprint-v2-content-hash-v1|dense-int8-v1|exact-utf8-v1|fastembed-0.8.0-mean-pooling|sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@fastembed-0.8.0-registry",
   "checkpoint_reused": false,
   "complete": true,
-  "generated_at": "2026-11-12T04:03:29.656071+00:00",
+  "generated_at": "2026-12-31T03:56:28.056533+00:00",
   "progress_made": true,
   "remaining": 0,
   "segments_completed": 1,
-  "source_fingerprint": "d4c546b7a0288ecc93dcdf670f2e90472c415fc395d4db38097bda3e4d0c9677",
-  "unique_after": 311070,
-  "unique_before": 310917,
+  "source_fingerprint": "a2bc7a8f8783b600a4a2c986affc86539f5dcb861d987faf35d5498c91bbda14",
+  "unique_after": 313754,
+  "unique_before": 311070,
   "unique_remaining": 0
 }

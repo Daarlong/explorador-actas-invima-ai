@@ -1,30 +1,30 @@
 {
-  "compressed_bytes": 336024824,
-  "database_bytes": 1263128576,
+  "compressed_bytes": 338774460,
+  "database_bytes": 1273954304,
   "database_file": "actas.db",
-  "database_sha256": "c30a137804409724c353795b7b09280ef9ba87161df2aed87b225b4b6fef20f4",
+  "database_sha256": "d83fe7e039174ae2ead945e5fab589b1d56ac32555c5d45ec4ddd7bf8bb2146c",
   "format_version": 1,
   "part_size_bytes": 94371840,
   "parts": [
     {
       "bytes": 94371840,
       "name": "actas.db.gz.part-000",
-      "sha256": "c192df0b494274de93f0d174b6dd478d31996dca71339a97ec24b3800a65ff7a"
+      "sha256": "ebeb727eedc36f7657ca2f23e262bf756b2655d931182a9983f9bee52d602be3"
     },
     {
       "bytes": 94371840,
       "name": "actas.db.gz.part-001",
-      "sha256": "dad8dd3b35bc8b40d550347fa9d7c411851a599d288d619b45009ce7e1993095"
+      "sha256": "7958ac21ede5d65b117fe58f6c8ebd18f42a8c3d89559f8768da7b012fa50245"
     },
     {
       "bytes": 94371840,
       "name": "actas.db.gz.part-002",
-      "sha256": "f6bfb45698066d1340a450bf2e0125474fd1cde28084ef1baef4991ab66f1efa"
+      "sha256": "46a9f2060dae105718f6499180605e419925e42b6c9c1f982ec7d039fd836478"
     },
     {
-      "bytes": 52909304,
+      "bytes": 55658940,
       "name": "actas.db.gz.part-003",
-      "sha256": "fcc68bf511852a7d1f93ae020bd37cacbbe4c686560bf7e93d3dd5dc23e14e3b"
+      "sha256": "e12429129d480b26245f2fc3e98f0e04f95c904e091b1b02928c789d9a3b3f88"
     }
   ]
 }
