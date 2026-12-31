@@ -648,12 +648,14 @@
     "2026-sempb-10-primera-parte",
     "2026-sempb-11-primera-parte",
     "2026-sempb-11-segunda-parte",
-    "2026-sempb-11-tercera-parte"
+    "2026-sempb-11-tercera-parte",
+    "2026-sempb-12-primera-parte",
+    "2026-sempb-12-tercera-parte"
   ],
-  "discovered_records": 649,
-  "generated_at": "2026-12-30T03:35:17.782416+00:00",
-  "html_bytes": 671571,
-  "html_sha256": "b5ca0b7e76c3a008ba53e594d670c3c42cc9a8a72f214a1c76a0b6593d88419f",
+  "discovered_records": 651,
+  "generated_at": "2026-12-31T03:46:25.669571+00:00",
+  "html_bytes": 671876,
+  "html_sha256": "affb1242bd80c6ffcac57e5632b8ad8b84b91f30e6b1ddd74268b7c96416ece5",
   "parser_version": "2",
   "records_without_url": 3,
   "source_page_url": "https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-medicamentos-sintesis",
@@ -672,6 +674,6 @@
     "2023": 57,
     "2024": 57,
     "2025": 40,
-    "2026": 26
+    "2026": 28
   }
 }
