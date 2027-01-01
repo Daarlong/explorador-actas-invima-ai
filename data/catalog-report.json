@@ -1,10 +1,10 @@
 {
   "catalog_records": 654,
-  "content_status": "changed",
+  "content_status": "unchanged",
   "currently_listed": 651,
   "discovered_records": 651,
   "duplicate_page_occurrences": 111,
-  "generated_at": "2026-12-31T03:46:25.669114+00:00",
+  "generated_at": "2027-01-01T03:52:52.635379+00:00",
   "manifest_documents": 647,
   "possible_number_gaps": [
     {
